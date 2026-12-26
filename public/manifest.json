@@ -1,0 +1,15 @@
+{
+  "manifestVersion": 1,
+  "id": "remnote-document-hotkeys",
+  "name": "Favorite Document Hotkeys",
+  "description": "Open up to five favorite RemNote documents with customizable shortcuts, even when the sidebar is hidden.",
+  "author": "coldenate",
+  "repoUrl": "https://github.com/coldenate/remnote-document-hotkeys",
+  "version": { "major": 1, "minor": 1, "patch": 0 },
+  "enableOnMobile": false,
+  "requestNative": false,
+  "requiredScopes": [
+    { "type": "All", "level": "Read" },
+    { "type": "KnowledgeBaseInfo", "level": "Read" }
+  ]
+}

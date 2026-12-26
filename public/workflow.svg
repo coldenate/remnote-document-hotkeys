@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="408" viewBox="0 0 1080 408" role="img" aria-labelledby="heading summary">
+  <title id="heading">Assign and reopen a favorite — illustrated example</title>
+  <desc id="summary">In Manage favorites, check that Lecture 4: Optics is the document to save and assign slot 1. From Exam review, press Control, Shift and 1 together to reopen Lecture 4: Optics with the sidebar hidden.</desc>
+  <defs>
+    <linearGradient id="paper" x2="100%" y2="60%">
+      <stop stop-color="#e0f6f8"/>
+      <stop offset="1" stop-color="#eee8fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="408" rx="26" fill="url(#paper)"/>
+  <g fill="#20243b" font-family="Arial, Helvetica, sans-serif" font-size="24">
+    <g fill="#fff" stroke="#d3d9eb" stroke-width="2">
+      <rect x="24" y="24" width="494" height="360" rx="20"/>
+      <rect x="562" y="24" width="494" height="360" rx="20"/>
+    </g>
+    <g font-weight="700">
+      <g fill="#4a409e">
+        <circle cx="75" cy="78" r="22"/>
+        <circle cx="613" cy="78" r="22"/>
+      </g>
+      <g fill="#fff" text-anchor="middle"><text x="75" y="86">1</text><text x="613" y="86">2</text></g>
+      <text x="112" y="87" font-size="29">Manage favorites</text>
+      <text x="650" y="87" font-size="29">Jump back</text>
+    </g>
+    <rect x="54" y="120" width="434" height="100" rx="14" fill="#f1efff"/>
+    <text x="76" y="155" fill="#4a409e" font-size="21" font-weight="700">Document to save</text>
+    <text x="76" y="197" font-size="29" font-weight="700">Lecture 4: Optics</text>
+    <rect x="54" y="251" width="48" height="48" rx="12" fill="#f1efff"/>
+    <text x="78" y="284" text-anchor="middle" fill="#4a409e" font-weight="700">1</text>
+    <text x="122" y="284" fill="#525971">Empty</text>
+    <rect x="325" y="247" width="163" height="56" rx="12" fill="#4a409e"/>
+    <text x="406" y="283" text-anchor="middle" font-weight="700" fill="#fff">Assign</text>
+    <path d="M54 323H488" stroke="#d3d9eb" stroke-width="2"/>
+    <text x="54" y="358" font-size="21" fill="#525971">Check the title, then assign slot 1.</text>
+    <text x="592" y="149" fill="#525971">From Exam review, press</text>
+    <g fill="#f6f7fc" stroke="#b7bed6" stroke-width="2">
+      <rect x="592" y="174" width="106" height="60" rx="11"/>
+      <rect x="744" y="174" width="128" height="60" rx="11"/>
+      <rect x="918" y="174" width="72" height="60" rx="11"/>
+    </g>
+    <g text-anchor="middle" font-size="27" font-weight="700">
+      <text x="645" y="214">Ctrl</text><text x="721" y="214">+</text>
+      <text x="808" y="214">Shift</text><text x="895" y="214">+</text><text x="954" y="214">1</text>
+    </g>
+    <rect x="592" y="263" width="434" height="60" rx="13" fill="#e1f5f3"/>
+    <path d="M612 284V303L621 297L630 303V284Q630 280 626 280H616Q612 280 612 284Z" fill="#166561"/>
+    <text x="648" y="302" font-size="27" font-weight="700" fill="#155754">Lecture 4: Optics</text>
+    <text x="592" y="358" font-size="21" fill="#525971">The sidebar stays hidden.</text>
+  </g>
+</svg>

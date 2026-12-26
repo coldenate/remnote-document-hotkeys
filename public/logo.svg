@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Favorite Document Hotkeys — bookmark with a star cutout</title>
+  <defs>
+    <linearGradient id="tile" x1="0%" y1="0%" x2="83%" y2="100%">
+      <stop offset="0%" stop-color="#B6EBEE"/>
+      <stop offset="62%" stop-color="#D8BCF5"/>
+      <stop offset="100%" stop-color="#91C6ED"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-20%" width="160%" height="155%">
+      <feDropShadow dx="0" dy="5" stdDeviation="3" flood-color="#655096" flood-opacity=".32"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#tile)"/>
+  <path fill="white" fill-rule="evenodd" filter="url(#shadow)" d="
+    M46 28 H82 Q94 28 94 40 V94 Q94 102 87 98 L67 86 Q64 84 61 86 L41 98 Q34 102 34 94 V40 Q34 28 46 28 Z
+    M62 42 Q64 38 66 42 L71 52 L82 53.5 Q86 54 83 57 L75 65 L77 76 Q77.5 80 74 78 L64 72.5 L54 78 Q50.5 80 51 76 L53 65 L45 57 Q42 54 46 53.5 L57 52 Z"/>
+</svg>
