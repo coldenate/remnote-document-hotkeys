@@ -1,6 +1,10 @@
 # Favorite Document Hotkeys
 
+[![Install from the RemNote marketplace](https://raw.githubusercontent.com/coldenate/remnote-document-hotkeys/main/.github/badges/remnote.svg)](https://www.remnote.com/plugins/remnote-document-hotkeys) [![GitHub release v1.1.0](https://raw.githubusercontent.com/coldenate/remnote-document-hotkeys/main/.github/badges/v1.1.0.svg)](https://github.com/coldenate/remnote-document-hotkeys/releases/tag/v1.1.0)
+
 Jump back to a lecture, reading list or project without opening the sidebar. Save up to five documents in each knowledge base. Each gets a numbered command and a shortcut you can change.
+
+[Install from the RemNote marketplace](https://www.remnote.com/plugins/remnote-document-hotkeys) or search for **Favorite Document Hotkeys** in **Settings → Plugins**.
 
 ## Save your first favorite
 
