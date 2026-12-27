@@ -1,80 +1,45 @@
-![White bookmark with a star cutout on a pastel tile](public/logo.svg)
-
 # Favorite Document Hotkeys
 
-Return to any of five RemNote documents without opening the sidebar. Give each document a number, then use its shortcut or run the named command in the omnibar. Favorites are local to this device and separate for each knowledge base.
+Jump back to a lecture, reading list or project without opening the sidebar. Save up to five documents in each knowledge base. Each gets a numbered command and a shortcut you can change.
 
-## Try it with a lecture
+## Save your first favorite
 
-1. Place the cursor in a nested note under **Lecture 4: Optics**. Run **Manage favorites** in the omnibar.
-2. Check **Document to save**. It should name the lecture, not the nested note. With split panes or a portal, choose the intended document if prompted. The source label and the end of the ID help distinguish identical titles.
-3. Select **Assign** on row **1**, check the saved confirmation and close the popup.
-4. Open **Exam review** and hide the sidebar. Press **Ctrl + Shift + 1** to reopen the lecture. On a Mac, use **Control**, not Command.
+1. On desktop or web, click inside a document and run **Manage favorites** in the omnibar. You can start from a nested note.
+2. Check **Document to save**. If you’re using a portal or split panes, choose the intended document. The source label and the end of the ID help distinguish identical titles.
+3. Choose **Assign** on row 1. Wait for **Saved**, then close the popup.
+4. Open another document and press **Ctrl + Shift + 1**. On a Mac, use the **Control** key. You can also run **Open favorite 1** in the omnibar.
 
-![Illustration: assign Lecture 4: Optics to the empty first row in Manage favorites. From Exam review, press Ctrl + Shift + 1 to reopen the lecture with the sidebar hidden.](public/workflow.svg)
+![Manage favorites in RemNote Guest with Ocean Currents and Marine Biology assigned to the first two slots.](public/screenshot.png)
 
-## Commands and shortcut conflicts
+## Manage your shortcuts
 
-| Omnibar command | Default shortcut | Action |
-| --- | --- | --- |
-| **Manage favorites** | None | Check the target, assign a slot or select a saved title to open it. |
-| **Open favorite 1** through **Open favorite 5** | **Ctrl + Shift + 1** through **Ctrl + Shift + 5** | Open that document, or show the corresponding row if it is empty or unavailable. |
+| To do this | Use |
+| --- | --- |
+| Open a favorite | **Ctrl + Shift + 1** through **Ctrl + Shift + 5**, or **Open favorite 1** through **Open favorite 5**. An empty slot opens the manager. |
+| Change a shortcut | Search for **Open favorite** in **Settings → Keyboard Shortcuts**. Assign each command a unique key combination. |
+| Change a destination | Open the new document, run **Manage favorites**, check the target, then **Replace** and confirm. |
+| Remove a favorite | Choose **Clear** and confirm. The document and the shortcut both stay in RemNote. |
 
-If you just used another plugin's sidebar or popup, return focus to the document editor before pressing the shortcut. RemNote may keep keystrokes inside that plugin. You can also run the command by name in the omnibar.
+You can rename or move a document within the same knowledge base. The shortcut follows its ID. Reopen the manager to see the new title.
 
-If the shortcut runs the wrong action, search for **Open favorite** in **Settings → Keyboard Shortcuts** and check all five bindings. RemNote can keep a shared shortcut without showing a warning. Give each command its own unused combination. When commands overlap, the most recent one cancels any earlier lookup still in progress. The plugin cannot recall an action already sent to RemNote or override a browser or operating system binding.
+## If a shortcut doesn’t work
 
-## Change a destination or remove a favorite
+- **Nothing happens or the wrong action runs.** Click inside the editor first. A sidebar, browser or system shortcut can intercept keys. RemNote may allow conflicting bindings without warning. Check all five shortcuts or select the title in **Manage favorites**. A newer command cancels any earlier lookup still in progress.
+- **The target is missing.** Open the document directly, focus its pane and try again. The picker checks the cursor, portal and up to four panes, following at most 24 levels from each starting point.
+- **Offline?** Reconnect and open the document directly before trying the shortcut again. RemNote may need to load it first.
+- **Unavailable.** Check whether the document was deleted, lost access or stopped being a document. Replace or clear just that slot.
+- **Read failed or the popup closed during a save.** Reopen the manager in the intended knowledge base and check the row. An in-flight write can still finish.
 
-- **Rename or move:** No reassignment is needed within the same knowledge base. The slot stores a document ID, not its title or path. Reopen the manager to see its current title.
-- **Replace:** Open the new document, run **Manage favorites**, verify the target and choose **Replace** on the occupied row. Confirm the new title.
-- **Clear:** Choose **Clear** and confirm. This empties just that slot. It does **not** delete the document or remove the command. Use **Cancel** to keep the assignment.
-- **Remove the plugin:** To discard saved IDs, clear the occupied rows in each knowledge base on this device first. Then disable or remove the plugin in **Settings → Plugins**. Stop any local development server you started.
+## Privacy and removal
 
-## Install on desktop
+Favorites stay on this device in RemNote’s local plugin storage. Each knowledge base has its own set of up to five document IDs. They survive restarts but can disappear if you clear local app data. They do not sync across devices.
 
-Use a RemNote desktop client with local plugin support. Mobile is not supported. These instructions use a local copy, not a marketplace listing.
+The sandbox requests **All · Read** to look up documents, titles and parents outside the current branch, plus **KnowledgeBaseInfo · Read** to separate assignments. It never edits notes or sends their contents to a third party.
 
-- **Installation ZIP:** If your client offers local ZIP import under **Settings → Plugins**, select `remnote-document-hotkeys.zip` or the built `PluginZip.zip`, not the source archive. Review the read permissions below before enabling it.
-- **Development URL:** If your client accepts a local URL instead, extract the installation ZIP or build from source. Serve the folder containing `manifest.json` (the build's `dist/` directory) with a CORS-enabled static server bound to loopback. In **Settings → Plugins → Build**, choose the localhost development option and enter the server's root URL, for example `http://127.0.0.1:4311/`. Keep that server running while using the plugin.
+To discard saved IDs, clear the occupied rows in each knowledge base on each device. Then disable or remove the plugin in **Settings → Plugins**.
 
-## Troubleshooting
+## Support and license
 
-**The document is missing from the picker.** Open it directly as a document, focus its pane and run **Manage favorites** again. The picker starts from the cursor, portal and up to four panes. It checks at most 24 levels per starting point, rather than scanning the knowledge base.
-
-**A row says Unavailable.** The document may be deleted, inaccessible or no longer marked as a document. Check access first. Replace or clear the affected row without changing the other slots. If a save fails after switching knowledge bases, reopen the manager in the intended one.
-
-**A row says Read failed.** Reopen the manager to retry loading that slot. The other rows remain usable.
-
-**I closed the manager during a save.** Reopen it to check the assignment. Closing stops pending checks. A write already sent to RemNote can still complete.
-
-**The shortcut ran but the page did not change.** Try selecting the saved title in the manager. RemNote can ignore a navigation request without returning an error, which the plugin cannot detect.
-
-## Privacy and permissions
-
-The plugin stores up to five document IDs per knowledge base in local plugin storage. They persist across restarts but do not sync to another device. Clearing local app data can remove them.
-
-- **All: Read** allows lookup of saved documents outside the focused subtree, including their titles and parent links.
-- **KnowledgeBaseInfo: Read** supplies the knowledge base ID used to separate assignments.
-
-The plugin runs in the sandbox. It requests no permission to edit notes, uses no native code and sends no note content to an external service.
-
-## Build and check the source
-
-Use Node.js 22 or newer and npm. From the standalone source root:
-
-```sh
-root="$(pwd -P)"
-npm --prefix "$root" prefix  # Check that this prints the same root before installing.
-npm --prefix "$root" ci
-npm --prefix "$root" run typecheck
-npm --prefix "$root" test
-npm --prefix "$root" run validate
-npm --prefix "$root" run build
-```
-
-Tests use synthetic documents. Validation checks the manifest with the pinned RemNote SDK. The build creates `dist/` and `PluginZip.zip`.
-
-## License
+[Report an issue](https://github.com/coldenate/remnote-document-hotkeys/issues) · [Version history](https://github.com/coldenate/remnote-document-hotkeys/blob/main/CHANGELOG.md)
 
 Copyright © 2026 coldenate. This plugin is available under the [MIT License](LICENSE.txt). Bundled dependencies retain their own licenses. See the [third-party notices](THIRD-PARTY-NOTICES.txt).
