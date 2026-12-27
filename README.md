@@ -20,7 +20,9 @@ Return to any of five RemNote documents without opening the sidebar. Give each d
 | **Manage favorites** | None | Check the target, assign a slot or select a saved title to open it. |
 | **Open favorite 1** through **Open favorite 5** | **Ctrl + Shift + 1** through **Ctrl + Shift + 5** | Open that document, or show the corresponding row if it is empty or unavailable. |
 
-If a shortcut does nothing or runs another action, try the same command by name in the omnibar. In **Settings → Keyboard Shortcuts**, search for **Open favorite** and check all five bindings. RemNote can keep a shared shortcut without showing a warning. Give each command its own unused combination. When commands overlap, the most recent one cancels any earlier lookup still in progress. The plugin cannot recall an action already sent to RemNote or override a browser or operating system binding.
+If you just used another plugin's sidebar or popup, return focus to the document editor before pressing the shortcut. RemNote may keep keystrokes inside that plugin. You can also run the command by name in the omnibar.
+
+If the shortcut runs the wrong action, search for **Open favorite** in **Settings → Keyboard Shortcuts** and check all five bindings. RemNote can keep a shared shortcut without showing a warning. Give each command its own unused combination. When commands overlap, the most recent one cancels any earlier lookup still in progress. The plugin cannot recall an action already sent to RemNote or override a browser or operating system binding.
 
 ## Change a destination or remove a favorite
 
