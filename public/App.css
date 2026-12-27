@@ -43,3 +43,7 @@
   .fdh button { padding-inline: 5px; }
   .fdh .fdh-action { min-width: 58px; }
 }
+.fdh .fdh-title {
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+  overflow: hidden; overflow-wrap: anywhere;
+}

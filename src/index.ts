@@ -9,7 +9,7 @@ declareIndexPlugin(async plugin => {
   try {
     await commands.register(WidgetLocation.Popup);
   } catch {
-    await plugin.app.toast('Could not register favorites. Check permissions and reload the plugin.');
+    await plugin.app.toast('Could not register favorites. Check permissions and reload the plugin.').catch(() => {});
   }
 }, async () => {
   // RemNote removes the index widget's command contributions on teardown.

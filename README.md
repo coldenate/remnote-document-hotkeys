@@ -20,7 +20,7 @@ Return to any of five RemNote documents without opening the sidebar. Give each d
 | **Manage favorites** | None | Check the target, assign a slot or select a saved title to open it. |
 | **Open favorite 1** through **Open favorite 5** | **Ctrl + Shift + 1** through **Ctrl + Shift + 5** | Open that document, or show the corresponding row if it is empty or unavailable. |
 
-If a shortcut does nothing or runs another action, try the same command by name in the omnibar. In **Settings → Keyboard Shortcuts**, search for that exact name (for example, **Open favorite 1**), record an unused combination and resolve any conflict shown. RemNote handles the shortcuts. The plugin cannot override a browser or operating system binding.
+If a shortcut does nothing or runs another action, try the same command by name in the omnibar. In **Settings → Keyboard Shortcuts**, search for **Open favorite** and check all five bindings. RemNote can keep a shared shortcut without showing a warning. Give each command its own unused combination. When commands overlap, the most recent one cancels any earlier lookup still in progress. The plugin cannot recall an action already sent to RemNote or override a browser or operating system binding.
 
 ## Change a destination or remove a favorite
 
@@ -41,6 +41,10 @@ Use a RemNote desktop client with local plugin support. Mobile is not supported.
 **The document is missing from the picker.** Open it directly as a document, focus its pane and run **Manage favorites** again. The picker starts from the cursor, portal and up to four panes. It checks at most 24 levels per starting point, rather than scanning the knowledge base.
 
 **A row says Unavailable.** The document may be deleted, inaccessible or no longer marked as a document. Check access first. Replace or clear the affected row without changing the other slots. If a save fails after switching knowledge bases, reopen the manager in the intended one.
+
+**A row says Read failed.** Reopen the manager to retry loading that slot. The other rows remain usable.
+
+**I closed the manager during a save.** Reopen it to check the assignment. Closing stops pending checks. A write already sent to RemNote can still complete.
 
 **The shortcut ran but the page did not change.** Try selecting the saved title in the manager. RemNote can ignore a navigation request without returning an error, which the plugin cannot detect.
 
