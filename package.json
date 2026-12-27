@@ -4,7 +4,7 @@
   "description": "Open up to five favorite RemNote documents with customizable shortcuts, even when the sidebar is hidden.",
   "private": true,
   "author": "coldenate",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": { "node": ">=22" },
   "scripts": {
     "typecheck": "tsc --noEmit",

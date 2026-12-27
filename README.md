@@ -77,4 +77,4 @@ Tests use synthetic documents. Validation checks the manifest with the pinned Re
 
 ## License
 
-The plugin is marked `UNLICENSED`; no open-source license is granted for the plugin itself. Bundled dependencies retain their own licenses. See [third-party notices](THIRD-PARTY-NOTICES.txt).
+Copyright © 2026 coldenate. This plugin is available under the [MIT License](LICENSE.txt). Bundled dependencies retain their own licenses. See the [third-party notices](THIRD-PARTY-NOTICES.txt).
