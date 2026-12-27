@@ -10,6 +10,7 @@ for (const name of ['index.html', 'manifest.json', 'logo.svg', 'workflow.svg', '
   files[name] = await readFile(`public/${name}`);
 }
 const readme = await readFile('README.md', 'utf8');
+files['LICENSE.txt'] = await readFile('LICENSE.txt');
 files['README.md'] = strToU8(readme.replaceAll('](public/', ']('));
 files['THIRD-PARTY-NOTICES.txt'] = await readFile('THIRD-PARTY-NOTICES.txt');
 for (const [name, ext] of [['index', 'ts'], ['manager', 'tsx']]) {
