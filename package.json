@@ -1,6 +1,6 @@
 {
   "name": "remnote-document-hotkeys",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Open up to five favorite RemNote documents with customizable shortcuts, even when the sidebar is hidden.",
   "private": true,
   "author": "coldenate",
